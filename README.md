@@ -19,3 +19,9 @@ This project is preserved in my GitHub repository intentionally—not as a showc
 * **The Pre-AI Era Learning Curve:** Developed during a time when AI-assisted coding tools did not exist to instantly resolve bugs or draft logic. Implementing a simple `for` loop or interacting with the file system required hours of manual searching, documentation reading, and deep debugging as a beginner.
 * **Codebase Reality:** The code can accurately be described as **spaghetti code**—non-modular, unoptimized, and far from enterprise standards. 
 * **Value of Preservation:** Leaving this repository public serves as a reminder of where my engineering journey started. It highlights the vast distance between writing my first loops under pressure and building clean, structured architectures today.
+
+---
+
+## 🙏 Acknowledgments
+
+A profound and sincere thank you to **Sondooq Al Watan** for sponsoring the iOS Design Challenge and providing the foundational support, resources, and mentorship that sparked my path in software engineering.
